@@ -17,11 +17,11 @@
   },
   "dependencies": {
     "@ghostery/adblocker": "2.20.3",
-    "tldts": "7.4.19"
+    "tldts": "7.6.2"
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "electron": "45.2.1",
+    "electron": "45.5.0",
     "electron-builder": "26.18.0",
     "png-to-ico": "3.0.2"
   },
